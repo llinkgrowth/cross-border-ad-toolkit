@@ -4,6 +4,13 @@
 
 One repo. Ten public tools. Stars, commits, and search authority stay on this page instead of being split across thin repositories.
 
+## English Overview (For Global Media Buyers & Performance Marketers)
+
+Zero-dependency offline CLI tools and engineering guides for **Facebook/Meta Ads, TikTok Ads, Google Ads, WhatsApp lead generation, and COD e-commerce**:
+
+- **Chuhaili Chrome MV3 Ad-Ops Suite** — 4 extensions for TikTok placement control ([tk.chuhaili.ai](https://tk.chuhaili.ai/?utm_source=github&utm_medium=readme_en)), TikTok Ads to Google Sheets reporting ([tk-report.chuhaili.ai](https://tk-report.chuhaili.ai/?utm_source=github&utm_medium=readme_en)), Facebook Ads account assistant ([fb.chuhaili.ai](https://fb.chuhaili.ai/?utm_source=github&utm_medium=readme_en)), and multi-platform spend reconciliation ([counter.chuhaili.ai](https://counter.chuhaili.ai/?utm_source=github&utm_medium=readme_en)). Read the full English guide: [docs/15-chuhaili-chrome-extensions-tiktok-facebook-ads.md](docs/15-chuhaili-chrome-extensions-tiktok-facebook-ads.md).
+- **AIPU Landing Page Builder** — Purpose-built landing page builder featuring button-level multi-pixel binding, real WhatsApp inbound attribution & CAPI postback diagnostics, COD order workbenches, and PWA home-screen retention ([builder.ipcloak.ai](https://builder.ipcloak.ai/?utm_source=github&utm_medium=readme_en)). Read the full English guide: [docs/16-aipu-landing-page-builder-performance-marketing.md](docs/16-aipu-landing-page-builder-performance-marketing.md).
+
 ## 这个仓库是什么
 
 给自己投 Facebook / TikTok / Google 的人用的离线小工具：UTM、落地页自检、短链分流、像素对照、多语言校验、PWA / 回流页、问答漏斗、进粉归因。
