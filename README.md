@@ -25,7 +25,7 @@ One repo. Ten public tools. Stars, commits, and search authority stay on this pa
 | [packages/quiz-wheel-funnel-demos](packages/quiz-wheel-funnel-demos/) | 问答分流 + 本地转盘 + 内置浏览器跳出 | [builder.ipcloak.ai](https://builder.ipcloak.ai) | `node packages/quiz-wheel-funnel-demos/cli.mjs --help` |
 | [packages/scrm-webhook-attribution-kit](packages/scrm-webhook-attribution-kit/) | 进粉短码归因 + Webhook 验签 + 防重发 | [scrm.chuhaili.ai](https://scrm.chuhaili.ai) | `node packages/scrm-webhook-attribution-kit/cli.mjs --help` |
 
-长文在 [docs/](docs/)。Wiki 原稿在 [wiki-src/](wiki-src/)，发布时贴进**本仓库**的 Wiki，不要另开仓库。
+长文在 [docs/](docs/)（最新新增：[出海狸全栈矩阵与 4 大 Chrome 插件指南](docs/13-出海狸全栈矩阵与四大Chrome投流插件指南.md)、[爱普落地页 8 大核心功能深度解析](docs/14-爱普落地页8大核心功能深度解析.md)）。Wiki 原稿在 [wiki-src/](wiki-src/)，发布时贴进**本仓库**的 Wiki，不要另开仓库。
 
 ## 一次跑完测试
 
@@ -63,6 +63,13 @@ GitHub 可以讲斗篷（cloak）和分流。讲的是**知识、对接和公开
 | 落地页源码目录 | [ulolo.online](https://www.ulolo.online/) |
 | 分流短链 | [link.ipcloak.ai](https://link.ipcloak.ai) |
 | 斗篷 / 访问规则 | [cloak.ipcloak.ai](https://cloak.ipcloak.ai) |
+| 出海狸 · 建站系统 | [chuhaili.ai](https://chuhaili.ai) |
+| 出海狸 · SCRM | [scrm.chuhaili.ai](https://scrm.chuhaili.ai) |
+| 出海狸 · FB助手 | [fb.chuhaili.ai](https://fb.chuhaili.ai) |
+| 出海狸 · 狸盾 | [shield.chuhaili.ai](https://shield.chuhaili.ai) |
+| 出海狸 · TK版位 | [tk.chuhaili.ai](https://tk.chuhaili.ai) |
+| 出海狸 · TK报表 | [tk-report.chuhaili.ai](https://tk-report.chuhaili.ai) |
+| 出海狸 · 广告对账 | [counter.chuhaili.ai](https://counter.chuhaili.ai) |
 
 本仓库是公开工具和说明。判定引擎和完整后台不在这个仓库里。
 
