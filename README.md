@@ -32,7 +32,7 @@ Zero-dependency offline CLI tools and engineering guides for **Facebook/Meta Ads
 | [packages/quiz-wheel-funnel-demos](packages/quiz-wheel-funnel-demos/) | 问答分流 + 本地转盘 + 内置浏览器跳出 | [builder.ipcloak.ai](https://builder.ipcloak.ai) | `node packages/quiz-wheel-funnel-demos/cli.mjs --help` |
 | [packages/scrm-webhook-attribution-kit](packages/scrm-webhook-attribution-kit/) | 进粉短码归因 + Webhook 验签 + 防重发 | [scrm.chuhaili.ai](https://scrm.chuhaili.ai) | `node packages/scrm-webhook-attribution-kit/cli.mjs --help` |
 
-长文在 [docs/](docs/)（最新新增：[出海狸全栈矩阵与 4 大 Chrome 插件指南](docs/13-出海狸全栈矩阵与四大Chrome投流插件指南.md)、[爱普落地页 8 大核心功能深度解析](docs/14-爱普落地页8大核心功能深度解析.md)）。Wiki 原稿在 [wiki-src/](wiki-src/)，发布时贴进**本仓库**的 Wiki，不要另开仓库。
+长文在 [docs/](docs/)（最新新增：[FB 像素、落地页跳转链接与 WhatsApp 开口回传完整实战教程](docs/17-FB像素落地页跳转链接与WhatsApp开口回传完整实战教程.md)、[出海狸全栈矩阵与 4 大 Chrome 插件指南](docs/13-出海狸全栈矩阵与四大Chrome投流插件指南.md)、[爱普落地页 8 大核心功能深度解析](docs/14-爱普落地页8大核心功能深度解析.md)）。Wiki 原稿在 [wiki-src/](wiki-src/)，发布时贴进**本仓库**的 Wiki，不要另开仓库。
 
 ## 一次跑完测试
 
