@@ -1,0 +1,7 @@
+title: "Cross-Border Ad Toolkit — Paid Media CLI Utilities & Engineering Guides"
+description: "Zero-dependency offline CLI tools, interactive calculators, and engineering guides for Meta Ads, TikTok Ads, WhatsApp attribution, and cross-border e-commerce."
+url: "https://llinkgrowth.github.io"
+baseurl: "/cross-border-ad-toolkit"
+plugins:
+  - jekyll-sitemap
+markdown: kramdown
